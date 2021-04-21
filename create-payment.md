@@ -1,32 +1,25 @@
 {
   "instructedAmount": {
-    "currency": "JOR",
-    "value": 850.5
+    "currency": "JOD",
+    "value": 15.5
   },
   "debtor": {
     "name": "John Doe",
     "address": "1 Park Street, NewYork",
     "isPrivate": true,
-    "casRecordId": "CwYMBA4IBw",
-    "alias": {
-      "type": "MOBILE",
-      "value": "+994515000000"
-    },
+    "casRecordId": "5465",
     "account": {
-      "IBAN": "JO42ABCJ0000000000233085564510"
+      "IBAN": "JO52ABCJ0001001100440901010012"
     }
   },
   "creditor": {
-    "name": "John Doe",
+    "name": "RANDA S",
     "address": "1 Park Street, NewYork",
-    "isPrivate": true,
     "alias": {
-      "type": "MOBILE",
-      "value": "+994515000000"
-    },
-    "account": {
-      "IBAN": "JO42ABCJ0000000000233085564510"
+      "name": "ALIAS",
+      "value": "8GB99"
     }
+		
   },
   "debtorAgent": {
     "bic": "ABCJJOA0"
