@@ -1,4 +1,4 @@
-`{
+{
   "instructedAmount": {
     "currency": "JOR",
     "value": 850.5
@@ -35,4 +35,4 @@
     "bic": "ABCJJOA0"
   },
   "transactionTypeCode": 11110
-}`
+}
