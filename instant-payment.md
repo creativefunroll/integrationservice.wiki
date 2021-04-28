@@ -1,4 +1,4 @@
-curl --location --request POST 'http://localhost:7777/portalserver/services/rest/v1/payments/input/instant-payment?country=JOR' \
+curl --location --request POST 'http://10.150.200.116:7080/portalserver/services/rest/v1/payments/input/instant-payment?country=JOR' \
 --header 'Content-Type: application/json' \
 --header 'Accept: application/json' \
 --header 'Cookie: anonymousUserId=b3b4ddf7-d2ea-44df-924c-e346ce7ad508; JSESSIONID=ozhtsi4neuti14jhn7gqke9x3; userLanguage=en-US; BBXSRF=d3d468d1-a1fb-493c-b6d2-185cb6da158e; BBXSRF=dc6c2d81-eb3c-46b8-aeef-cdf200a162d8' \
